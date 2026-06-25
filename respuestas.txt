@@ -1,0 +1,3 @@
+A.recordar el nombre de los comandos
+B.aprender los usos de la consola
+C.nose
